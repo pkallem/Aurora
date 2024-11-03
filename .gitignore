@@ -1,0 +1,6 @@
+terraform/.terraform*
+terraform/terraform.tfstate*
+.envnode_modules/
+__pycache__/
+.env
+.DS_Store
